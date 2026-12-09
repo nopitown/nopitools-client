@@ -24,6 +24,29 @@ The client has been tested with Node.js 26 and npm. Start the [nopitools](https:
 
 4. Run `npm run dev` and open the URL that Vite prints in the terminal.
 
+## Routes
+
+### Dashboard
+
+| Path       | Purpose                  |
+| ---------- | ------------------------ |
+| `/`        | Redirects to `/icon-me`. |
+| `/icon-me` | Icon Me dashboard.       |
+| `/post-me` | Post Me dashboard.       |
+
+### Dashboard API
+
+The browser sends requests to the dashboard's same-origin API routes. The dashboard server forwards requests to Nopitools using `LOCAL_API_URL` and adds the `X-Client-Secret` header server-side, so the secret stays out of browser code and requests. The server also converts API output paths into browser URLs and serves the generated images from the shared local output directory.
+
+| Method | Path                  | Purpose                                     |
+| ------ | --------------------- | ------------------------------------------- |
+| GET    | `/api/icon-me`        | List generated icon runs.                   |
+| POST   | `/api/icon-me`        | Generate icons.                             |
+| GET    | `/api/post-me`        | List generated post runs.                   |
+| POST   | `/api/post-me`        | Generate a post draft and infographic.      |
+| GET    | `/api/post-me/assets` | List infographic templates and accessories. |
+| GET    | `/api/files/<path>`   | Serve a generated image from local storage. |
+
 ## Use the dashboard
 
 - **Icon Me** (`/icon-me`). Describe the icons you want to generate, one per line, and click **Generate icons**. Each line is one variation and uses one unit of quota. The API limits how many variations it accepts per request. Below the form, **Generated icons** lists the generated icons, newest first, with the description of each one.
@@ -32,8 +55,6 @@ The client has been tested with Node.js 26 and npm. Start the [nopitools](https:
 ## Update the API client
 
 When the API changes, update the [OpenAPI contract](src/api/openapi.json) and run `npm run codegen`. The generator writes and formats the HTTP client and the TanStack Query hooks in [src/api/generated/](src/api/generated/). You can check that they match the contract with `npm run codegen -- --check`.
-
-Browser mutations go through the TanStack Start server. The server adds the secret, calls the local API, and serves images from the `output/` folder of `API_DATA_DIR` at `/api/files/…`.
 
 ## Development commands
 
