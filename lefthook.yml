@@ -1,0 +1,7 @@
+pre-commit:
+  parallel: true
+  commands:
+    eslint:
+      run: npm run lint
+    prettier:
+      run: npm run format:check

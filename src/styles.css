@@ -1,0 +1,45 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'Open Sans';
+  src: url('./assets/open-sans.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Vollkorn';
+  src: url('./assets/vollkorn.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: 'Open Sans', Arial, sans-serif;
+  --font-display: 'Vollkorn', Georgia, serif;
+
+  --color-ink: #101a26;
+  --color-ink-muted: #526073;
+  --color-canvas: #f8f7f3;
+  --color-surface-muted: #f1eee7;
+  --color-line: #e1dbcf;
+  --color-field-border: #a69d8d;
+  --color-gold: #ebb141;
+  --color-gold-hover: #fcd06e;
+  --color-gold-soft: #fff4d9;
+  --color-gold-dark: #80560f;
+}
+
+@layer base {
+  h1,
+  h2 {
+    font-family: var(--font-display);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-gold-dark);
+    outline-offset: 3px;
+  }
+}

@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.output/
+.tanstack/
+package-lock.json
+.env*
+docs/
+src/routeTree.gen.ts

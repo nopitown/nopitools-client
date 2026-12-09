@@ -1,0 +1,18 @@
+steps:
+  - id: install
+    name: 'node:26.13.1'
+    entrypoint: npm
+    args: ['ci']
+    env: ['CI=true', 'LEFTHOOK=0']
+
+  - id: lint
+    name: 'node:26.13.1'
+    entrypoint: npm
+    args: ['run', 'lint']
+    waitFor: ['install']
+
+  - id: prettier
+    name: 'node:26.13.1'
+    entrypoint: npm
+    args: ['run', 'format:check']
+    waitFor: ['install']
