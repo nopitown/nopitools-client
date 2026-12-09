@@ -1,14 +1,14 @@
 import { useQueryClient } from '@tanstack/react-query'
-import { apiBaseUrl } from '../../api/apiBaseUrl'
-import { useListIconRunsIconMeGetKey } from '../../api/generated/queries/common'
+import { apiBaseUrl } from '@/api/apiBaseUrl'
+import { useListIconRunsIconMeGetKey } from '@/api/generated/queries/common'
 import {
   useIconMeIconMePost,
   useListIconRunsIconMeGet,
-} from '../../api/generated/queries/queries'
-import { GenerationForm } from '../../components/generation/GenerationForm'
+} from '@/api/generated/queries/queries'
+import { GenerationForm } from '@/components/generation/GenerationForm'
 import { IconGallery, type IconRun } from './IconGallery'
-import { GenerationFeedback } from '../../components/generation/GenerationFeedback'
-import { GenerationHistory } from '../../components/generation/GenerationHistory'
+import { GenerationFeedback } from '@/components/generation/GenerationFeedback'
+import { GenerationHistory } from '@/components/generation/GenerationHistory'
 
 export function IconGenerator() {
   const queryClient = useQueryClient()

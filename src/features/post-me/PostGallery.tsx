@@ -1,5 +1,5 @@
-import { CopyableText } from '../../components/CopyableText'
-import { ImageLightbox } from '../../components/ImageLightbox'
+import { CopyableText } from '@/components/CopyableText'
+import { ImageLightbox } from '@/components/ImageLightbox'
 
 export type PostRun = {
   id: string

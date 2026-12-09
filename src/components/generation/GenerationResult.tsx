@@ -1,6 +1,6 @@
 import { useState } from 'react'
-import { CopyableText } from '../CopyableText'
-import { ImageLightbox } from '../ImageLightbox'
+import { CopyableText } from '@/components/CopyableText'
+import { ImageLightbox } from '@/components/ImageLightbox'
 
 export function GenerationResult({
   images,

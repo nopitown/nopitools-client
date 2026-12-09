@@ -10,5 +10,8 @@ export default defineConfig(({ mode }) => {
     'API_SECRET',
   ])
   for (const [key, value] of Object.entries(env)) process.env[key] ??= value
-  return { plugins: [tanstackStart(), react(), tailwind()] }
+  return {
+    plugins: [tanstackStart(), react(), tailwind()],
+    resolve: { tsconfigPaths: true },
+  }
 })

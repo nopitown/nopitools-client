@@ -9,7 +9,7 @@ import {
   isCrossSite,
   resolveOutputPath,
   type ApiRun,
-} from '../generation/output.server'
+} from '@/features/generation/output.server'
 
 const notFoundMessage = 'Post not found.'
 

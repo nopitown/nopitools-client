@@ -1,4 +1,4 @@
-import { ImageLightbox } from '../../components/ImageLightbox'
+import { ImageLightbox } from '@/components/ImageLightbox'
 
 export type IconRun = {
   id: string

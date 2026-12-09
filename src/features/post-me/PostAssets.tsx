@@ -1,7 +1,7 @@
 import { useEffect, useId, useState } from 'react'
 import { AssetCatalog, type PostAssets as Assets } from './AssetCatalog'
-import { useListPostAssetsPostMeAssetsGet } from '../../api/generated/queries/queries'
-import { apiBaseUrl } from '../../api/apiBaseUrl'
+import { useListPostAssetsPostMeAssetsGet } from '@/api/generated/queries/queries'
+import { apiBaseUrl } from '@/api/apiBaseUrl'
 
 const storageKey = 'post-me:assets-open'
 

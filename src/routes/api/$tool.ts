@@ -1,6 +1,6 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { generateIcons, listIconRuns } from '../../features/icon-me/icon-me.server'
-import { generatePost, listPostRuns } from '../../features/post-me/post-me.server'
+import { generateIcons, listIconRuns } from '@/features/icon-me/icon-me.server'
+import { generatePost, listPostRuns } from '@/features/post-me/post-me.server'
 
 const handlers = {
   'icon-me': { GET: listIconRuns, POST: generateIcons },

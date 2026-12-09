@@ -4,7 +4,7 @@ import {
   forwardGeneration,
   forwardRunList,
   type ApiRun,
-} from '../generation/output.server'
+} from '@/features/generation/output.server'
 
 export function generateIcons(request: Request) {
   return forwardGeneration(request, 'icon-me', parseIconResult)

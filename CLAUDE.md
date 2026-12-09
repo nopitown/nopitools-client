@@ -8,6 +8,10 @@
 
 - UI components must use UI SDK (`@ui-sdk/react`). Do not build primitives from scratch when UI SDK provides them.
 
+## Imports
+
+- Use `@/` for imports that cross directories within `src/`. Keep `./` imports for files in the same directory.
+
 ## Data fetching
 
 - All queries and mutations must use React Query (`@tanstack/react-query`). Do not call `fetch` or the API client directly from components.

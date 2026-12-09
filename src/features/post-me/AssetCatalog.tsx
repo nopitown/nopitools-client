@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { ImageLightbox } from '../../components/ImageLightbox'
+import { ImageLightbox } from '@/components/ImageLightbox'
 
 export type Template = {
   name: string

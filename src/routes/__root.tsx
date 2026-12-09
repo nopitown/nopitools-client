@@ -1,7 +1,7 @@
 import { createRootRoute, HeadContent, Outlet, Scripts } from '@tanstack/react-router'
-import { DashboardLayout } from '../components/DashboardLayout'
-import logo from '../assets/nopitown-logo.svg?url'
-import styles from '../styles.css?url'
+import { DashboardLayout } from '@/components/DashboardLayout'
+import logo from '@/assets/nopitown-logo.svg?url'
+import styles from '@/styles.css?url'
 
 export const Route = createRootRoute({
   head: () => ({

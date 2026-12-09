@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { serveOutputFile } from '../../../features/generation/output.server'
+import { serveOutputFile } from '@/features/generation/output.server'
 
 export const Route = createFileRoute('/api/files/$')({
   server: {

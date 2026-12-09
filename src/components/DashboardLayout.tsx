@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import { Link } from '@tanstack/react-router'
-import logo from '../assets/nopitown-logo.svg?url'
+import logo from '@/assets/nopitown-logo.svg?url'
 
 export function DashboardLayout({ children }: { children: ReactNode }) {
   return (
