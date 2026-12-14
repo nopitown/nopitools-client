@@ -76,7 +76,10 @@ export function PostGallery({ runs }: { runs: PostRun[] }) {
               {run.text === null ? (
                 <p className="text-ink-muted">The draft could not be loaded.</p>
               ) : (
-                <CopyableText title="Post text" text={run.text} />
+                <CopyableText
+                  text={run.text}
+                  label={`Post text for ${run.postId}, run ${run.id}`}
+                />
               )}
               <ImageLightbox
                 src={run.image}
