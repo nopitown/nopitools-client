@@ -135,7 +135,7 @@ function AssetGroup<T extends { name: string; image: string }>({
               <ImageLightbox
                 src={item.image}
                 alt={imageAlt(item)}
-                className="bg-surface-muted p-4"
+                className="rounded-none border-0 bg-surface-muted p-4 focus-visible:-outline-offset-4"
               >
                 <img
                   src={item.image}
