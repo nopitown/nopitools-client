@@ -13,7 +13,7 @@ export function GenerationResult({
 }) {
   return (
     <section className="mt-8 space-y-5 rounded-2xl border border-line bg-white p-6">
-      {text !== null && <CopyableText title="Post text" text={text} />}
+      {text !== null && <CopyableText text={text} label="Generated post text" />}
       <h2 className="font-semibold">{imageLabel}</h2>
       <div className="grid gap-4 sm:grid-cols-2">
         {images.map((image, index) => (
