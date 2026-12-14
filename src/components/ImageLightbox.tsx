@@ -22,7 +22,7 @@ export function ImageLightbox({ src, alt, children, className = '' }: Props) {
     <Dialog>
       <DialogTrigger
         aria-label={`View ${alt} full screen`}
-        className={`block w-full cursor-zoom-in ${className}`}
+        className={`block h-auto w-full cursor-zoom-in ${className}`}
       >
         {children}
       </DialogTrigger>
