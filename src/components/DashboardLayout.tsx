@@ -22,7 +22,7 @@ export function DashboardLayout({ children }: { children: ReactNode }) {
             <Link
               key={to}
               to={to}
-              className="rounded-lg px-4 py-2.5 text-sm font-semibold no-underline focus-visible:outline-gold"
+              className="rounded-lg px-4 py-2.5 text-sm font-semibold focus-visible:outline-gold"
               activeProps={{ className: 'bg-gold text-ink hover:bg-gold-hover' }}
               inactiveProps={{
                 className: 'text-white/85 hover:bg-white/10 hover:text-white',
